@@ -1,0 +1,1995 @@
+[
+ {
+  "name": "det_jsonl_ours_striprcnn_v0test",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/infer_gzda_12e_ep12_full/predictions.jsonl",
+  "size_mb": 7.4,
+  "container": "jsonl",
+  "n_records_sampled": 2399,
+  "n_records_with_preds": 2399,
+  "top_type": "record_stream",
+  "n_records_total": 2399,
+  "record_keys": {
+   "file_name": 2399,
+   "source_scene": 2399,
+   "n_gt": 2399,
+   "scene_prob_det_scene": 2399,
+   "scene_prob_scene_only": 2399,
+   "n_pred": 2399,
+   "predictions": 2399
+  },
+  "box_keys": {
+   "rbox": 36762,
+   "poly": 36762,
+   "hbb": 36762,
+   "score": 36762
+  },
+  "id_keys": {
+   "file_name": 2399
+  },
+  "score_keys": {
+   "score": 36762
+  },
+  "n_preds_sampled": 36762,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3001,
+   "p50": 0.8298,
+   "mean": 0.7666347723192427,
+   "max": 0.9999,
+   "n": 36762
+  },
+  "n_ge_0.5": 31206,
+  "n_ge_0.3": 36762,
+  "n_ge_0.25": 36762,
+  "n_ge_0.1": 36762,
+  "n_ge_0.05": 36762,
+  "n_ge_0.01": 36762,
+  "n_ge_0.001": 36762,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57079,
+   "p50": -0.099405,
+   "mean": -0.06852343017246068,
+   "max": 1.57079,
+   "n": 36762
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.449,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 36762,
+  "hbb_match_ratio": 0.7912,
+  "center_xy": {
+   "min_x": 0.5,
+   "max_x": 1022.0,
+   "min_y": 0.0,
+   "max_y": 1022.0
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 2399,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 333,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "det_jsonl_yolo26n_obb_v0test",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/infer_gzda_yolo26n_obb/predictions.jsonl",
+  "size_mb": 74.73,
+  "container": "jsonl",
+  "n_records_sampled": 2399,
+  "n_records_with_preds": 2399,
+  "top_type": "record_stream",
+  "n_records_total": 2399,
+  "record_keys": {
+   "file_name": 2399,
+   "predictions": 2399
+  },
+  "box_keys": {
+   "rbox": 331325,
+   "hbb": 331325,
+   "score": 331325
+  },
+  "id_keys": {
+   "file_name": 2399
+  },
+  "score_keys": {
+   "score": 331325
+  },
+  "n_preds_sampled": 331325,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.0010000031907111406,
+   "p50": 0.011068359017372131,
+   "mean": 0.09554951325906459,
+   "max": 0.9532692432403564,
+   "n": 331325
+  },
+  "n_ge_0.5": 23223,
+  "n_ge_0.3": 37094,
+  "n_ge_0.25": 42030,
+  "n_ge_0.1": 69306,
+  "n_ge_0.05": 94608,
+  "n_ge_0.01": 171477,
+  "n_ge_0.001": 331325,
+  "score_decimals_max": 19,
+  "angles": {
+   "min": -1.0470352172851562,
+   "p50": -0.021988891065120697,
+   "mean": -0.09079458184752495,
+   "max": 0.875353991985321,
+   "n": 331325
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.047,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.098,
+  "le90_ratio_w_ge_h": 0.5566,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 331325,
+  "hbb_match_ratio": 1.0,
+  "center_xy": {
+   "min_x": -7.7,
+   "max_x": 1022.5,
+   "min_y": -34.9,
+   "max_y": 1023.1
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0001,
+  "gt_align": {
+   "n_pred_images": 2399,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 333,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "det_jsonl_yolo26n_obb_ep60_v0test",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/infer_gzda_yolo26n_obb_ep60/predictions.jsonl",
+  "size_mb": 70.45,
+  "container": "jsonl",
+  "n_records_sampled": 2399,
+  "n_records_with_preds": 2399,
+  "top_type": "record_stream",
+  "n_records_total": 2399,
+  "record_keys": {
+   "file_name": 2399,
+   "predictions": 2399
+  },
+  "box_keys": {
+   "rbox": 312324,
+   "hbb": 312324,
+   "score": 312324
+  },
+  "id_keys": {
+   "file_name": 2399
+  },
+  "score_keys": {
+   "score": 312324
+  },
+  "n_preds_sampled": 312324,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.0010000269394367933,
+   "p50": 0.01198414247483015,
+   "mean": 0.11198371546506906,
+   "max": 0.9681389331817627,
+   "n": 312324
+  },
+  "n_ge_0.5": 27956,
+  "n_ge_0.3": 41563,
+  "n_ge_0.25": 46271,
+  "n_ge_0.1": 71985,
+  "n_ge_0.05": 94896,
+  "n_ge_0.01": 165504,
+  "n_ge_0.001": 312324,
+  "score_decimals_max": 19,
+  "angles": {
+   "min": -1.0366438627243042,
+   "p50": -0.011941052973270416,
+   "mean": -0.08590868612552721,
+   "max": 0.8879068493843079,
+   "n": 312324
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.0366,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.089,
+  "le90_ratio_w_ge_h": 0.5519,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 312324,
+  "hbb_match_ratio": 1.0,
+  "center_xy": {
+   "min_x": -8.8,
+   "max_x": 1022.7,
+   "min_y": -12.6,
+   "max_y": 1023.2
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0001,
+  "gt_align": {
+   "n_pred_images": 2399,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 333,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "det_jsonl_std_ours_v3test",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/std_gzda3test/ours_12e_ep12/predictions.jsonl",
+  "size_mb": 5.13,
+  "container": "jsonl",
+  "n_records_sampled": 2066,
+  "n_records_with_preds": 2066,
+  "top_type": "record_stream",
+  "n_records_total": 2066,
+  "record_keys": {
+   "file_name": 2066,
+   "source_scene": 2066,
+   "n_gt": 2066,
+   "scene_prob_det_scene": 2066,
+   "scene_prob_scene_only": 2066,
+   "n_pred": 2066,
+   "predictions": 2066
+  },
+  "box_keys": {
+   "rbox": 25041,
+   "poly": 25041,
+   "hbb": 25041,
+   "score": 25041
+  },
+  "id_keys": {
+   "file_name": 2066
+  },
+  "score_keys": {
+   "score": 25041
+  },
+  "n_preds_sampled": 25041,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3001,
+   "p50": 0.8564,
+   "mean": 0.7819169681721975,
+   "max": 0.9999,
+   "n": 25041
+  },
+  "n_ge_0.5": 21450,
+  "n_ge_0.3": 25041,
+  "n_ge_0.25": 25041,
+  "n_ge_0.1": 25041,
+  "n_ge_0.05": 25041,
+  "n_ge_0.01": 25041,
+  "n_ge_0.001": 25041,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57079,
+   "p50": -0.03383,
+   "mean": -0.0579157801206022,
+   "max": 1.57079,
+   "n": 25041
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.469,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 25041,
+  "hbb_match_ratio": 0.7872,
+  "center_xy": {
+   "min_x": 0.8,
+   "max_x": 1022.0,
+   "min_y": 0.5,
+   "max_y": 1022.0
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 2066,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 0,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "det_jsonl_std_yolo_v3test",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/std_gzda3test/yolo26n_obb_ep60/predictions.jsonl",
+  "size_mb": 55.7,
+  "container": "jsonl",
+  "n_records_sampled": 2066,
+  "n_records_with_preds": 2066,
+  "top_type": "record_stream",
+  "n_records_total": 2066,
+  "record_keys": {
+   "file_name": 2066,
+   "predictions": 2066
+  },
+  "box_keys": {
+   "rbox": 246734,
+   "hbb": 246734,
+   "score": 246734
+  },
+  "id_keys": {
+   "file_name": 2066
+  },
+  "score_keys": {
+   "score": 246734
+  },
+  "n_preds_sampled": 246734,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.0010000269394367933,
+   "p50": 0.009405513759702444,
+   "mean": 0.10038506854776494,
+   "max": 0.9681389331817627,
+   "n": 246734
+  },
+  "n_ge_0.5": 19800,
+  "n_ge_0.3": 29066,
+  "n_ge_0.25": 32329,
+  "n_ge_0.1": 49978,
+  "n_ge_0.05": 66372,
+  "n_ge_0.01": 120795,
+  "n_ge_0.001": 246734,
+  "score_decimals_max": 19,
+  "angles": {
+   "min": -1.0341455936431885,
+   "p50": -0.005132533609867096,
+   "mean": -0.060830565906633334,
+   "max": 0.8879068493843079,
+   "n": 246734
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.0341,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.075,
+  "le90_ratio_w_ge_h": 0.5437,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 246734,
+  "hbb_match_ratio": 1.0,
+  "center_xy": {
+   "min_x": -8.8,
+   "max_x": 1022.7,
+   "min_y": -12.6,
+   "max_y": 1023.2
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 2066,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 0,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "det_jsonl_allobb_v0test",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/allobb_infer_gzda_v0_test/predictions.jsonl",
+  "size_mb": 8.46,
+  "container": "jsonl",
+  "n_records_sampled": 2399,
+  "n_records_with_preds": 2399,
+  "top_type": "record_stream",
+  "n_records_total": 2399,
+  "record_keys": {
+   "file_name": 2399,
+   "source_scene": 2399,
+   "n_gt": 2399,
+   "scene_prob_det_scene": 2399,
+   "scene_prob_scene_only": 2399,
+   "n_pred": 2399,
+   "predictions": 2399
+  },
+  "box_keys": {
+   "rbox": 42332,
+   "poly": 42332,
+   "hbb": 42332,
+   "score": 42332
+  },
+  "id_keys": {
+   "file_name": 2399
+  },
+  "score_keys": {
+   "score": 42332
+  },
+  "n_preds_sampled": 42332,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3001,
+   "p50": 0.7956,
+   "mean": 0.7403327813474441,
+   "max": 0.9995,
+   "n": 42332
+  },
+  "n_ge_0.5": 34543,
+  "n_ge_0.3": 42332,
+  "n_ge_0.25": 42332,
+  "n_ge_0.1": 42332,
+  "n_ge_0.05": 42332,
+  "n_ge_0.01": 42332,
+  "n_ge_0.001": 42332,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57076,
+   "p50": -0.104095,
+   "mean": -0.060009821411698014,
+   "max": 1.57077,
+   "n": 42332
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.423,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 42332,
+  "hbb_match_ratio": 0.8076,
+  "center_xy": {
+   "min_x": 1.5,
+   "max_x": 1022.0,
+   "min_y": 0.0,
+   "max_y": 1021.4
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 2399,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 333,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "rank400_mix_full12e_ep12",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/mix_full12e_ep12/predictions.jsonl",
+  "size_mb": 0.98,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "source_scene": 400,
+   "n_gt": 400,
+   "scene_prob_det_scene": 400,
+   "scene_prob_scene_only": 400,
+   "n_pred": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 4802,
+   "poly": 4802,
+   "hbb": 4802,
+   "score": 4802
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 4802
+  },
+  "n_preds_sampled": 4802,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3004,
+   "p50": 0.8826,
+   "mean": 0.7993240316534777,
+   "max": 0.9999,
+   "n": 4802
+  },
+  "n_ge_0.5": 4180,
+  "n_ge_0.3": 4802,
+  "n_ge_0.25": 4802,
+  "n_ge_0.1": 4802,
+  "n_ge_0.05": 4802,
+  "n_ge_0.01": 4802,
+  "n_ge_0.001": 4802,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57069,
+   "p50": -0.02882,
+   "mean": -0.052252384423157015,
+   "max": 1.57079,
+   "n": 4802
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.387,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 4802,
+  "hbb_match_ratio": 0.8282,
+  "center_xy": {
+   "min_x": 5.5,
+   "max_x": 1019.6,
+   "min_y": 5.1,
+   "max_y": 1020.0
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_mix_full12e_ep12_lo",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/mix_full12e_ep12_lo/predictions.jsonl",
+  "size_mb": 2.48,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "source_scene": 400,
+   "n_gt": 400,
+   "scene_prob_det_scene": 400,
+   "scene_prob_scene_only": 400,
+   "n_pred": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 12782,
+   "poly": 12782,
+   "hbb": 12782,
+   "score": 12782
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 12782
+  },
+  "n_preds_sampled": 12782,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.001,
+   "p50": 0.07185,
+   "mean": 0.32686750899702705,
+   "max": 0.9999,
+   "n": 12782
+  },
+  "n_ge_0.5": 4180,
+  "n_ge_0.3": 4803,
+  "n_ge_0.25": 4993,
+  "n_ge_0.1": 6005,
+  "n_ge_0.05": 6805,
+  "n_ge_0.01": 8937,
+  "n_ge_0.001": 12782,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57069,
+   "p50": -0.035545,
+   "mean": -0.007549473478328899,
+   "max": 1.57079,
+   "n": 12782
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.428,
+  "le90_ratio_w_ge_h": 0.9999,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 12782,
+  "hbb_match_ratio": 0.7796,
+  "center_xy": {
+   "min_x": 0.0,
+   "max_x": 1022.0,
+   "min_y": 0.0,
+   "max_y": 1022.0
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_mix_bysrc",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/mix_bysrc/predictions.jsonl",
+  "size_mb": 1.05,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "source_scene": 400,
+   "n_gt": 400,
+   "scene_prob_det_scene": 400,
+   "scene_prob_scene_only": 400,
+   "n_pred": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 5175,
+   "poly": 5175,
+   "hbb": 5175,
+   "score": 5175
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 5175
+  },
+  "n_preds_sampled": 5175,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3002,
+   "p50": 0.8741,
+   "mean": 0.7849980676328502,
+   "max": 0.9994,
+   "n": 5175
+  },
+  "n_ge_0.5": 4363,
+  "n_ge_0.3": 5175,
+  "n_ge_0.25": 5175,
+  "n_ge_0.1": 5175,
+  "n_ge_0.05": 5175,
+  "n_ge_0.01": 5175,
+  "n_ge_0.001": 5175,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57052,
+   "p50": -0.04731,
+   "mean": -0.038269928502415465,
+   "max": 1.5706,
+   "n": 5175
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5706,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.384,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 5175,
+  "hbb_match_ratio": 0.8126,
+  "center_xy": {
+   "min_x": 2.1,
+   "max_x": 1021.2,
+   "min_y": 0.5,
+   "max_y": 1021.7
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_gzda_only",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/gzda_only/predictions.jsonl",
+  "size_mb": 0.99,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "source_scene": 400,
+   "n_gt": 400,
+   "scene_prob_det_scene": 400,
+   "scene_prob_scene_only": 400,
+   "n_pred": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 4852,
+   "poly": 4852,
+   "hbb": 4852,
+   "score": 4852
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 4852
+  },
+  "n_preds_sampled": 4852,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3004,
+   "p50": 0.8768,
+   "mean": 0.7885053998351195,
+   "max": 0.9947,
+   "n": 4852
+  },
+  "n_ge_0.5": 4144,
+  "n_ge_0.3": 4852,
+  "n_ge_0.25": 4852,
+  "n_ge_0.1": 4852,
+  "n_ge_0.05": 4852,
+  "n_ge_0.01": 4852,
+  "n_ge_0.001": 4852,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.56944,
+   "p50": -0.036035,
+   "mean": -0.04417880461665293,
+   "max": 1.57015,
+   "n": 4852
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5701,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.392,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 4852,
+  "hbb_match_ratio": 0.8232,
+  "center_xy": {
+   "min_x": 5.8,
+   "max_x": 1018.0,
+   "min_y": 4.8,
+   "max_y": 1018.2
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_gzda_only_scene",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/gzda_only_scene/predictions.jsonl",
+  "size_mb": 1.01,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "source_scene": 400,
+   "n_gt": 400,
+   "scene_prob_det_scene": 400,
+   "scene_prob_scene_only": 400,
+   "n_pred": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 4977,
+   "poly": 4977,
+   "hbb": 4977,
+   "score": 4977
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 4977
+  },
+  "n_preds_sampled": 4977,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3001,
+   "p50": 0.8899,
+   "mean": 0.7969137231263813,
+   "max": 0.9957,
+   "n": 4977
+  },
+  "n_ge_0.5": 4260,
+  "n_ge_0.3": 4977,
+  "n_ge_0.25": 4977,
+  "n_ge_0.1": 4977,
+  "n_ge_0.05": 4977,
+  "n_ge_0.01": 4977,
+  "n_ge_0.001": 4977,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57067,
+   "p50": -0.04355,
+   "mean": -0.05176286517982721,
+   "max": 1.57061,
+   "n": 4977
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5707,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.397,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 4977,
+  "hbb_match_ratio": 0.8214,
+  "center_xy": {
+   "min_x": 5.7,
+   "max_x": 1018.1,
+   "min_y": 6.1,
+   "max_y": 1018.2
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_mix30k",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/mix30k/predictions.jsonl",
+  "size_mb": 1.04,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "source_scene": 400,
+   "n_gt": 400,
+   "scene_prob_det_scene": 400,
+   "scene_prob_scene_only": 400,
+   "n_pred": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 5137,
+   "poly": 5137,
+   "hbb": 5137,
+   "score": 5137
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 5137
+  },
+  "n_preds_sampled": 5137,
+  "ids_lexicographically_sorted": false,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3001,
+   "p50": 0.8524,
+   "mean": 0.7709427292193888,
+   "max": 0.999,
+   "n": 5137
+  },
+  "n_ge_0.5": 4276,
+  "n_ge_0.3": 5137,
+  "n_ge_0.25": 5137,
+  "n_ge_0.1": 5137,
+  "n_ge_0.05": 5137,
+  "n_ge_0.01": 5137,
+  "n_ge_0.001": 5137,
+  "score_decimals_max": 4,
+  "angles": {
+   "min": -1.57076,
+   "p50": -0.0352,
+   "mean": -0.04750203620790345,
+   "max": 1.57074,
+   "n": 5137
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.361,
+  "le90_ratio_w_ge_h": 0.9998,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 5137,
+  "hbb_match_ratio": 0.8193,
+  "center_xy": {
+   "min_x": 3.3,
+   "max_x": 1021.9,
+   "min_y": 0.0,
+   "max_y": 1018.5
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_yolo26n_obb",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/yolo26n_obb/predictions.jsonl",
+  "size_mb": 10.08,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 44590,
+   "hbb": 44590,
+   "score": 44590
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 44590
+  },
+  "n_preds_sampled": 44590,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.00100010319147259,
+   "p50": 0.00688538933172822,
+   "mean": 0.07873412318193569,
+   "max": 0.9322360754013062,
+   "n": 44590
+  },
+  "n_ge_0.5": 2721,
+  "n_ge_0.3": 4150,
+  "n_ge_0.25": 4679,
+  "n_ge_0.1": 7387,
+  "n_ge_0.05": 9863,
+  "n_ge_0.01": 19239,
+  "n_ge_0.001": 44590,
+  "score_decimals_max": 19,
+  "angles": {
+   "min": -1.0059903860092163,
+   "p50": -0.01634047832340002,
+   "mean": -0.09282237637348817,
+   "max": 0.8354756236076355,
+   "n": 44590
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.006,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.052,
+  "le90_ratio_w_ge_h": 0.5315,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 44590,
+  "hbb_match_ratio": 1.0,
+  "center_xy": {
+   "min_x": -6.9,
+   "max_x": 1022.1,
+   "min_y": -34.9,
+   "max_y": 1022.2
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0001,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "rank400_yolo26n_obb_ep60",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/yolo26n_obb_ep60/predictions.jsonl",
+  "size_mb": 9.97,
+  "container": "jsonl",
+  "n_records_sampled": 400,
+  "n_records_with_preds": 400,
+  "top_type": "record_stream",
+  "n_records_total": 400,
+  "record_keys": {
+   "file_name": 400,
+   "predictions": 400
+  },
+  "box_keys": {
+   "rbox": 44097,
+   "hbb": 44097,
+   "score": 44097
+  },
+  "id_keys": {
+   "file_name": 400
+  },
+  "score_keys": {
+   "score": 44097
+  },
+  "n_preds_sampled": 44097,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.0010000707115978003,
+   "p50": 0.007152196019887924,
+   "mean": 0.08640242924520544,
+   "max": 0.956572413444519,
+   "n": 44097
+  },
+  "n_ge_0.5": 3040,
+  "n_ge_0.3": 4518,
+  "n_ge_0.25": 5029,
+  "n_ge_0.1": 7723,
+  "n_ge_0.05": 10195,
+  "n_ge_0.01": 19284,
+  "n_ge_0.001": 44097,
+  "score_decimals_max": 19,
+  "angles": {
+   "min": -0.9942612648010254,
+   "p50": -0.009600207209587097,
+   "mean": -0.08601012621789611,
+   "max": 0.8136143684387207,
+   "n": 44097
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 0.9943,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.061,
+  "le90_ratio_w_ge_h": 0.538,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 44097,
+  "hbb_match_ratio": 1.0,
+  "center_xy": {
+   "min_x": -1.8,
+   "max_x": 1022.7,
+   "min_y": -1.7,
+   "max_y": 1022.0
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0001,
+  "gt_align": {
+   "n_pred_images": 400,
+   "n_gt_images": 2066,
+   "n_common": 400,
+   "n_pred_only": 0,
+   "n_gt_only": 1666
+  }
+ },
+ {
+  "name": "mmrotate_detections_strip",
+  "path": "/data1/wzh26/code/Strip-R-CNN/work_dirs/gzda_strip_s/test_67716/detections.jsonl",
+  "size_mb": 11.97,
+  "container": "jsonl",
+  "n_records_sampled": 2066,
+  "n_records_with_preds": 2066,
+  "top_type": "record_stream",
+  "n_records_total": 2066,
+  "record_keys": {
+   "image": 2066,
+   "width": 2066,
+   "height": 2066,
+   "detections": 2066
+  },
+  "box_keys": {
+   "category": 64224,
+   "score": 64224,
+   "rbox_xywha_rad": 64224,
+   "polygon_xy": 64224
+  },
+  "id_keys": {
+   "image": 2066
+  },
+  "score_keys": {
+   "score": 64224
+  },
+  "n_preds_sampled": 64224,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.050002,
+   "p50": 0.38675550000000003,
+   "mean": 0.4773392709578973,
+   "max": 0.997686,
+   "n": 64224
+  },
+  "n_ge_0.5": 28670,
+  "n_ge_0.3": 35420,
+  "n_ge_0.25": 37781,
+  "n_ge_0.1": 51526,
+  "n_ge_0.05": 64224,
+  "n_ge_0.01": 64224,
+  "n_ge_0.001": 64224,
+  "score_decimals_max": 6,
+  "angles": {
+   "min": -1.57079,
+   "p50": -0.03749,
+   "mean": -0.038791130574240155,
+   "max": 1.57078,
+   "n": 64224
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.468,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0,
+  "center_xy": {
+   "min_x": 0.0,
+   "max_x": 1023.0,
+   "min_y": 0.0,
+   "max_y": 1023.0
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0,
+  "gt_align": {
+   "n_pred_images": 2066,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 0,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "bigimg_pipe_shard3",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/allobb_pipe_big/shard3/urban_tongrenshi-5.json",
+  "size_mb": 2.97,
+  "container": "json",
+  "top_keys": [
+   "scene",
+   "category",
+   "tif",
+   "width",
+   "height",
+   "n_gt",
+   "tile",
+   "stride",
+   "score_thr",
+   "nms_iou",
+   "gate_thr",
+   "timing",
+   "no_cls",
+   "with_cls"
+  ],
+  "n_records_sampled": 0,
+  "top_type": "dict_other",
+  "n_records_total": 0,
+  "record_keys": {},
+  "box_keys": {},
+  "id_keys": {},
+  "score_keys": {},
+  "n_preds_sampled": 0,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": null,
+  "score_decimals_max": 0,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "bigimg_vl",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/allobb_vl_big/urban_tongrenshi-5.json",
+  "size_mb": 2.55,
+  "container": "json",
+  "top_keys": [
+   "scene",
+   "name",
+   "category",
+   "n_gt",
+   "n_det",
+   "expand",
+   "box_only_iou50",
+   "vectorllm_iou50",
+   "box_only_iou70",
+   "vectorllm_iou70",
+   "instances"
+  ],
+  "n_records_sampled": 0,
+  "top_type": "dict_other",
+  "n_records_total": 0,
+  "record_keys": {},
+  "box_keys": {},
+  "id_keys": {},
+  "score_keys": {},
+  "n_preds_sampled": 0,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": null,
+  "score_decimals_max": 0,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "bigimg_vl_hbb",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/allobb_vl_big_official_hbb/urban_tongrenshi-5.json",
+  "size_mb": 2.55,
+  "container": "json",
+  "top_keys": [
+   "scene",
+   "name",
+   "category",
+   "n_gt",
+   "n_det",
+   "expand",
+   "box_only_iou50",
+   "vectorllm_iou50",
+   "box_only_iou70",
+   "vectorllm_iou70",
+   "instances"
+  ],
+  "n_records_sampled": 0,
+  "top_type": "dict_other",
+  "n_records_total": 0,
+  "record_keys": {},
+  "box_keys": {},
+  "id_keys": {},
+  "score_keys": {},
+  "n_preds_sampled": 0,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": null,
+  "score_decimals_max": 0,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "bigimg_yolo_detect_speedup",
+  "path": "/data1/wzh26/code/detect-speedup/output/yolo_test/json/rural_anshunshi-4.json",
+  "size_mb": 17.37,
+  "container": "json",
+  "top_keys": [
+   "image",
+   "backend",
+   "image_size",
+   "model",
+   "devices",
+   "reader_workers",
+   "worker_count",
+   "imgsz",
+   "conf",
+   "tile_size",
+   "stride",
+   "batch_size",
+   "queue_size",
+   "tiles",
+   "global_nms",
+   "raw_detections",
+   "merged_detections",
+   "detections"
+  ],
+  "n_records_sampled": 3965,
+  "scene_meta": {
+   "image": "/data1/wzh26/data/building_img_shp/output/rural_anshunshi-4/rural_anshunshi-4.tif",
+   "backend": "rasterio",
+   "image_size": {
+    "width": 22491,
+    "height": 20340
+   },
+   "model": "/data1/wzh26/be_models/yolo26x-seg/merged_mAP50_95_gt_0.40/weights/best.pt",
+   "devices": [
+    "cuda:1",
+    "cuda:0"
+   ],
+   "reader_workers": 1,
+   "worker_count": 2,
+   "imgsz": 640,
+   "conf": 0.3,
+   "tile_size": 640,
+   "stride": 512,
+   "batch_size": 24,
+   "queue_size": 8,
+   "tiles": 1760,
+   "global_nms": true,
+   "raw_detections": 5875,
+   "merged_detections": 3965
+  },
+  "top_type": "bigimage_scene",
+  "n_records_total": 3965,
+  "record_keys": {
+   "bbox_xyxy": 3965,
+   "score": 3965,
+   "class_id": 3965,
+   "class_name": 3965,
+   "tile_xyxy": 3965,
+   "segment_xy": 3965,
+   "segment_xy_regularized": 3866
+  },
+  "box_keys": {
+   "bbox_xyxy": 3965,
+   "score": 3965,
+   "class_id": 3965,
+   "class_name": 3965,
+   "tile_xyxy": 3965,
+   "segment_xy": 3965,
+   "segment_xy_regularized": 3866
+  },
+  "id_keys": {
+   "null": 3965
+  },
+  "score_keys": {
+   "score": 3965
+  },
+  "n_preds_sampled": 3965,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.3001587986946106,
+   "p50": 0.6739117503166199,
+   "mean": 0.6496049675033493,
+   "max": 0.9416242241859436,
+   "n": 3965
+  },
+  "n_ge_0.5": 2860,
+  "n_ge_0.3": 3965,
+  "n_ge_0.25": 3965,
+  "n_ge_0.1": 3965,
+  "n_ge_0.05": 3965,
+  "n_ge_0.01": 3965,
+  "n_ge_0.001": 3965,
+  "score_decimals_max": 17,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "bigimg_vectorllm_polys",
+  "path": "/data1/wzh26/code/detect-speedup/output/pre1023_vectorllm/polygons.jsonl",
+  "size_mb": 10.18,
+  "container": "jsonl",
+  "n_records_sampled": 4000,
+  "n_records_with_preds": 4000,
+  "top_type": "record_stream",
+  "n_records_total": 4000,
+  "record_keys": {
+   "row": 4000,
+   "crop_tile": 4000,
+   "bbox_tile": 4000,
+   "score": 4000,
+   "polygon": 4000,
+   "n_vertices": 4000,
+   "text": 4000
+  },
+  "box_keys": {
+   "row": 4000,
+   "crop_tile": 4000,
+   "bbox_tile": 4000,
+   "score": 4000,
+   "polygon": 4000,
+   "n_vertices": 4000,
+   "text": 4000
+  },
+  "id_keys": {
+   "null": 4000
+  },
+  "score_keys": {
+   "score": 4000
+  },
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.7261365056037903,
+   "p50": 0.7959145903587341,
+   "mean": 0.8033933928608894,
+   "max": 0.9686180353164673,
+   "n": 4000
+  },
+  "n_ge_0.5": 4000,
+  "n_ge_0.3": 4000,
+  "n_ge_0.25": 4000,
+  "n_ge_0.1": 4000,
+  "n_ge_0.05": 4000,
+  "n_ge_0.01": 4000,
+  "n_ge_0.001": 4000,
+  "score_decimals_max": 16,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "coco_p3_scnet_segm",
+  "path": "/data1/wzh26/runs/gzda_v0_test_infer/p3_scnet-r101.segm.json",
+  "size_mb": 26.71,
+  "container": "json",
+  "top_keys": null,
+  "n_records_sampled": 4000,
+  "top_type": "list",
+  "n_records_total": 4000,
+  "record_keys": {
+   "image_id": 4000,
+   "bbox": 4000,
+   "score": 4000,
+   "category_id": 4000,
+   "segmentation": 4000
+  },
+  "box_keys": {
+   "image_id": 4000,
+   "bbox": 4000,
+   "score": 4000,
+   "category_id": 4000,
+   "segmentation": 4000
+  },
+  "id_keys": {
+   "image_id": 4000
+  },
+  "score_keys": {
+   "score": 4000
+  },
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 3947,
+  "scores": {
+   "min": 0.0010002489434555173,
+   "p50": 0.03133351355791092,
+   "mean": 0.18220073911416693,
+   "max": 0.9861435294151306,
+   "n": 4000
+  },
+  "n_ge_0.5": 641,
+  "n_ge_0.3": 866,
+  "n_ge_0.25": 949,
+  "n_ge_0.1": 1333,
+  "n_ge_0.05": 1706,
+  "n_ge_0.01": 2627,
+  "n_ge_0.001": 4000,
+  "score_decimals_max": 19,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "coco_p3_scnet_bbox",
+  "path": "/data1/wzh26/runs/gzda_v0_test_infer/p3_scnet-r101.bbox.json",
+  "size_mb": 8.34,
+  "container": "json",
+  "top_keys": null,
+  "n_records_sampled": 4000,
+  "top_type": "list",
+  "n_records_total": 4000,
+  "record_keys": {
+   "image_id": 4000,
+   "bbox": 4000,
+   "score": 4000,
+   "category_id": 4000
+  },
+  "box_keys": {
+   "image_id": 4000,
+   "bbox": 4000,
+   "score": 4000,
+   "category_id": 4000
+  },
+  "id_keys": {
+   "image_id": 4000
+  },
+  "score_keys": {
+   "score": 4000
+  },
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 3947,
+  "scores": {
+   "min": 0.0010002489434555173,
+   "p50": 0.03133351355791092,
+   "mean": 0.18220073911416693,
+   "max": 0.9861435294151306,
+   "n": 4000
+  },
+  "n_ge_0.5": 641,
+  "n_ge_0.3": 866,
+  "n_ge_0.25": 949,
+  "n_ge_0.1": 1333,
+  "n_ge_0.05": 1706,
+  "n_ge_0.01": 2627,
+  "n_ge_0.001": 4000,
+  "score_decimals_max": 19,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "coco_yolo_preds",
+  "path": "/data1/wzh26/runs/gzda_v0_test_infer/yolo26n-seg/predictions.json",
+  "size_mb": 56.06,
+  "container": "json",
+  "top_keys": null,
+  "n_records_sampled": 2399,
+  "top_type": "list",
+  "n_records_total": 2399,
+  "record_keys": {
+   "image_id": 2399,
+   "file_name": 2399,
+   "width": 2399,
+   "height": 2399,
+   "boxes": 2399
+  },
+  "box_keys": {
+   "x1": 323099,
+   "y1": 323099,
+   "x2": 323099,
+   "y2": 323099,
+   "score": 323099,
+   "class_id": 323099,
+   "class_name": 323099
+  },
+  "id_keys": {
+   "file_name": 2399
+  },
+  "score_keys": {
+   "score": 323099
+  },
+  "n_preds_sampled": 323099,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 0,
+  "scores": {
+   "min": 0.0010000159963965416,
+   "p50": 0.009580045007169247,
+   "mean": 0.07620520028885452,
+   "max": 0.947862982749939,
+   "n": 323099
+  },
+  "n_ge_0.5": 15835,
+  "n_ge_0.3": 27149,
+  "n_ge_0.25": 31231,
+  "n_ge_0.1": 55537,
+  "n_ge_0.05": 79804,
+  "n_ge_0.01": 158979,
+  "n_ge_0.001": 323099,
+  "score_decimals_max": 19,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0,
+  "gt_align": {
+   "n_pred_images": 2399,
+   "n_gt_images": 2066,
+   "n_common": 2066,
+   "n_pred_only": 333,
+   "n_gt_only": 0
+  }
+ },
+ {
+  "name": "coco_p2pformer_gzda_v3",
+  "path": "/data1/wzh26/data/gzda_v3_eval/p2pformer_segm.json",
+  "size_mb": 53.96,
+  "container": "json",
+  "top_keys": null,
+  "n_records_sampled": 4000,
+  "top_type": "list",
+  "n_records_total": 4000,
+  "record_keys": {
+   "image_id": 4000,
+   "bbox": 4000,
+   "score": 4000,
+   "category_id": 4000,
+   "segmentation": 4000
+  },
+  "box_keys": {
+   "image_id": 4000,
+   "bbox": 4000,
+   "score": 4000,
+   "category_id": 4000,
+   "segmentation": 4000
+  },
+  "id_keys": {
+   "image_id": 4000
+  },
+  "score_keys": {
+   "score": 4000
+  },
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 3941,
+  "scores": {
+   "min": 0.009518223814666271,
+   "p50": 0.10476665571331978,
+   "mean": 0.15325358019443228,
+   "max": 0.6656171083450317,
+   "n": 4000
+  },
+  "n_ge_0.5": 83,
+  "n_ge_0.3": 608,
+  "n_ge_0.25": 800,
+  "n_ge_0.1": 2061,
+  "n_ge_0.05": 3119,
+  "n_ge_0.01": 3999,
+  "n_ge_0.001": 4000,
+  "score_decimals_max": 18,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0
+ },
+ {
+  "name": "gt_v3_test_poly",
+  "path": "/data1/wzh26/data/gzda_v3_human_del/annotations/instances_test.json",
+  "size_mb": 11.09,
+  "container": "json",
+  "top_keys": [
+   "info",
+   "licenses",
+   "images",
+   "annotations",
+   "categories"
+  ],
+  "n_records_sampled": 4000,
+  "n_images": 2066,
+  "n_annotations": 21700,
+  "categories": [
+   {
+    "id": 0,
+    "name": "building",
+    "supercategory": "building"
+   }
+  ],
+  "info": {
+   "description": "gzda_v0 building segmentation",
+   "date_created": "",
+   "version": "v0"
+  },
+  "images_sample": [
+   {
+    "id": 1,
+    "file_name": "rural_anshunshi-4_tile0000.tif",
+    "width": 1024,
+    "height": 1024,
+    "has_building": true,
+    "source_scene": "rural_anshunshi-4"
+   },
+   {
+    "id": 2,
+    "file_name": "rural_anshunshi-4_tile0002.tif",
+    "width": 1024,
+    "height": 1024,
+    "has_building": true,
+    "source_scene": "rural_anshunshi-4"
+   }
+  ],
+  "top_type": "coco_gt",
+  "n_records_total": 4000,
+  "record_keys": {
+   "id": 4000,
+   "image_id": 4000,
+   "category_id": 4000,
+   "iscrowd": 4000,
+   "segmentation": 4000,
+   "bbox": 4000,
+   "area": 4000
+  },
+  "box_keys": {
+   "id": 4000,
+   "image_id": 4000,
+   "category_id": 4000,
+   "iscrowd": 4000,
+   "segmentation": 4000,
+   "bbox": 4000,
+   "area": 4000
+  },
+  "id_keys": {
+   "image_id": 4000
+  },
+  "score_keys": {},
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 3748,
+  "scores": null,
+  "score_decimals_max": 0,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0,
+  "center_xy": {
+   "min_x": 4.8,
+   "max_x": 1018.4,
+   "min_y": 4.1,
+   "max_y": 1018.4
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0
+ },
+ {
+  "name": "gt_v3_test_rbox",
+  "path": "/data1/wzh26/data/gzda_v3_human_del/annotations/instances_test_rbox.json",
+  "size_mb": 15.19,
+  "container": "json",
+  "top_keys": [
+   "info",
+   "licenses",
+   "images",
+   "annotations",
+   "categories"
+  ],
+  "n_records_sampled": 4000,
+  "n_images": 2066,
+  "n_annotations": 21700,
+  "categories": [
+   {
+    "id": 0,
+    "name": "building",
+    "supercategory": "building"
+   }
+  ],
+  "info": {
+   "description": "gzda_v0 building segmentation",
+   "date_created": "",
+   "version": "v0"
+  },
+  "images_sample": [
+   {
+    "id": 1,
+    "file_name": "rural_anshunshi-4_tile0000.tif",
+    "width": 1024,
+    "height": 1024,
+    "has_building": true,
+    "source_scene": "rural_anshunshi-4"
+   },
+   {
+    "id": 2,
+    "file_name": "rural_anshunshi-4_tile0002.tif",
+    "width": 1024,
+    "height": 1024,
+    "has_building": true,
+    "source_scene": "rural_anshunshi-4"
+   }
+  ],
+  "top_type": "coco_gt",
+  "n_records_total": 4000,
+  "record_keys": {
+   "id": 4000,
+   "image_id": 4000,
+   "category_id": 4000,
+   "iscrowd": 4000,
+   "segmentation": 4000,
+   "bbox": 4000,
+   "area": 4000,
+   "aabb": 4000,
+   "conversion_iou": 4000
+  },
+  "box_keys": {
+   "id": 4000,
+   "image_id": 4000,
+   "category_id": 4000,
+   "iscrowd": 4000,
+   "segmentation": 4000,
+   "bbox": 4000,
+   "area": 4000,
+   "aabb": 4000,
+   "conversion_iou": 4000
+  },
+  "id_keys": {
+   "image_id": 4000
+  },
+  "score_keys": {},
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 3748,
+  "scores": null,
+  "score_decimals_max": 0,
+  "angles": {
+   "min": -1.5689852483140596,
+   "p50": 0.0,
+   "mean": 0.05779562075341098,
+   "max": 1.5707963267948966,
+   "n": 4000
+  },
+  "angle_unit_guess": "rad",
+  "angle_abs_max": 1.5708,
+  "angle_abs_gt_pi_2": 0,
+  "w_over_h_p50": 1.365,
+  "le90_ratio_w_ge_h": 1.0,
+  "neg_wh_count": 0,
+  "nan_count": 0,
+  "n_poly_checked": 4000,
+  "poly_vs_rbox_iou": {
+   "min": 0.3547,
+   "p1": 0.5476,
+   "p50": 0.799,
+   "mean": 0.7951,
+   "frac_lt_0p9": 0.8762
+  },
+  "n_hbb_checked": 4000,
+  "hbb_match_ratio": 1.0,
+  "center_xy": {
+   "min_x": 2.0,
+   "max_x": 1023.9,
+   "min_y": 4.3,
+   "max_y": 1022.2
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0
+ },
+ {
+  "name": "gt_rank400",
+  "path": "/data1/wzh26/vectorllm_v3_obb/output/rank400/ann400.json",
+  "size_mb": 5.84,
+  "container": "json",
+  "top_keys": [
+   "images",
+   "annotations",
+   "categories"
+  ],
+  "n_records_sampled": 4000,
+  "n_images": 400,
+  "n_annotations": 4665,
+  "categories": [
+   {
+    "id": 0,
+    "name": "building",
+    "supercategory": "building"
+   }
+  ],
+  "info": null,
+  "images_sample": [
+   {
+    "id": 1,
+    "file_name": "rural_anshunshi-4_tile0000.tif",
+    "width": 1024,
+    "height": 1024,
+    "has_building": true,
+    "source_scene": "rural_anshunshi-4"
+   },
+   {
+    "id": 2,
+    "file_name": "rural_anshunshi-4_tile0002.tif",
+    "width": 1024,
+    "height": 1024,
+    "has_building": true,
+    "source_scene": "rural_anshunshi-4"
+   }
+  ],
+  "top_type": "coco_gt",
+  "n_records_total": 4000,
+  "record_keys": {
+   "id": 4000,
+   "image_id": 4000,
+   "category_id": 4000,
+   "iscrowd": 4000,
+   "segmentation": 4000,
+   "bbox": 4000,
+   "area": 4000
+  },
+  "box_keys": {
+   "id": 4000,
+   "image_id": 4000,
+   "category_id": 4000,
+   "iscrowd": 4000,
+   "segmentation": 4000,
+   "bbox": 4000,
+   "area": 4000
+  },
+  "id_keys": {
+   "image_id": 4000
+  },
+  "score_keys": {},
+  "n_preds_sampled": 4000,
+  "ids_lexicographically_sorted": true,
+  "n_dup_ids": 3748,
+  "scores": null,
+  "score_decimals_max": 0,
+  "angles": null,
+  "nan_count": 0,
+  "n_poly_checked": 0,
+  "n_hbb_checked": 0,
+  "center_xy": {
+   "min_x": 4.8,
+   "max_x": 1018.4,
+   "min_y": 4.1,
+   "max_y": 1018.4
+  },
+  "bounds_ref": [
+   1024,
+   1024
+  ],
+  "frac_center_out_of_bounds": 0.0
+ }
+]

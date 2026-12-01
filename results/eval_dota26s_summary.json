@@ -1,0 +1,82 @@
+{
+ "n_tile": 3086,
+ "rows": [
+  {
+   "arm": "rok_lam0.25",
+   "mAP": 0.4201,
+   "mAP50": 0.6732,
+   "mAP75": 0.4449,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": null,
+   "HPR": null,
+   "dq": null
+  },
+  {
+   "arm": "rok_center",
+   "mAP": 0.4178,
+   "mAP50": 0.6724,
+   "mAP75": 0.4425,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": 0.0889,
+   "HPR": 0.8351,
+   "dq": 0.0001
+  },
+  {
+   "arm": "rok_lam0.50",
+   "mAP": 0.4203,
+   "mAP50": 0.6723,
+   "mAP75": 0.4446,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": null,
+   "HPR": null,
+   "dq": null
+  },
+  {
+   "arm": "rok_center_lam0.50",
+   "mAP": 0.4189,
+   "mAP50": 0.6722,
+   "mAP75": 0.4434,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": null,
+   "HPR": null,
+   "dq": null
+  },
+  {
+   "arm": "rok_center_lam0.25",
+   "mAP": 0.4189,
+   "mAP50": 0.6721,
+   "mAP75": 0.4437,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": null,
+   "HPR": null,
+   "dq": null
+  },
+  {
+   "arm": "identity",
+   "mAP": 0.4189,
+   "mAP50": 0.672,
+   "mAP75": 0.4433,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": 0.0,
+   "HPR": 1.0,
+   "dq": 0.0
+  },
+  {
+   "arm": "rok",
+   "mAP": 0.4184,
+   "mAP50": 0.6707,
+   "mAP75": 0.4438,
+   "n_pred": 61357,
+   "n_classes": 15,
+   "DR": 0.1802,
+   "HPR": 0.7177,
+   "dq": 0.0013
+  }
+ ]
+}

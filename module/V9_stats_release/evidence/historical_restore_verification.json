@@ -1,0 +1,28 @@
+{
+  "version": "V9-stats",
+  "source_files_verified": 9,
+  "checkpoints": [
+    {
+      "seed": 101,
+      "parameters": 13148,
+      "blend": 0.5,
+      "fused_reference_max_error": 0.0,
+      "strict_load": true,
+      "nonempty_pass": true,
+      "empty_pass": true,
+      "input_unchanged": true
+    },
+    {
+      "seed": 103,
+      "parameters": 13148,
+      "blend": 0.5,
+      "fused_reference_max_error": 0.0,
+      "strict_load": true,
+      "nonempty_pass": true,
+      "empty_pass": true,
+      "input_unchanged": true
+    }
+  ],
+  "gpu": "NVIDIA A10",
+  "status": "passed"
+}

@@ -1,0 +1,10 @@
+# 中间产物与大数据（体积原因排除，可由脚本重跑生成）
+work_dirs/
+__pycache__/
+*.pyc
+*.pth
+!module/V9_stats_release/eps_refiner_v9/weights/*.pth
+!module/pear/weights/*
+*.log
+*.log.json
+/tmp/

@@ -1,0 +1,24 @@
+{
+ "gt": "/data1/wzh26/code_obb/work_dirs/eval_dota_val/gt_subset.json",
+ "base": "/data1/wzh26/code_obb/work_dirs/eval_dota_val/pred_identity.json",
+ "cmp": "/data1/wzh26/code_obb/work_dirs/eval_dota_val/pred_v9_3dim.json",
+ "n_images": 3096,
+ "iters": 300,
+ "score_thr": 0.05,
+ "stats": {
+  "AP50": {
+   "mean": 0.2465,
+   "ci_lo": 0.1032,
+   "ci_hi": 0.3751,
+   "p_le0": 0.0,
+   "win_rate": 1.0
+  },
+  "AP75": {
+   "mean": 0.7287,
+   "ci_lo": 0.4793,
+   "ci_hi": 1.0276,
+   "p_le0": 0.0,
+   "win_rate": 1.0
+  }
+ }
+}

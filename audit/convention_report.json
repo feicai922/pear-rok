@@ -1,0 +1,99 @@
+{
+ "det": [
+  {
+   "name": "ours_strip_std",
+   "n": 25041,
+   "theta_min": -1.5708,
+   "theta_max": 1.5708,
+   "theta_q": [
+    -1.5605,
+    -1.4312,
+    -0.7574,
+    -0.0338,
+    0.5852,
+    1.448,
+    1.562
+   ],
+   "frac_w_lt_h": 0.0,
+   "frac_theta_neg": 0.5312,
+   "frac_theta_in_neg_pi4_pi4": 0.5651,
+   "hbb_mismatch_ratio": 0.2128,
+   "poly_vs_rbox_iou_p1": 0.6604,
+   "poly_vs_rbox_iou_p50": 0.9997
+  },
+  {
+   "name": "yolo26n_ep60_std",
+   "n": 246734,
+   "theta_min": -1.0341,
+   "theta_max": 0.8879,
+   "theta_q": [
+    -0.8451,
+    -0.7456,
+    -0.3065,
+    -0.0051,
+    0.1701,
+    0.5463,
+    0.6653
+   ],
+   "frac_w_lt_h": 0.4563,
+   "frac_theta_neg": 0.5361,
+   "frac_theta_in_neg_pi4_pi4": 0.9682,
+   "hbb_mismatch_ratio": 0.0,
+   "poly_vs_rbox_iou_p1": null,
+   "poly_vs_rbox_iou_p50": null
+  },
+  {
+   "name": "allobb",
+   "n": 42332,
+   "theta_min": -1.5708,
+   "theta_max": 1.5708,
+   "theta_q": [
+    -1.5506,
+    -1.3933,
+    -0.7266,
+    -0.1041,
+    0.614,
+    1.4248,
+    1.5573
+   ],
+   "frac_w_lt_h": 0.0,
+   "frac_theta_neg": 0.5568,
+   "frac_theta_in_neg_pi4_pi4": 0.5728,
+   "hbb_mismatch_ratio": 0.1924,
+   "poly_vs_rbox_iou_p1": 0.658,
+   "poly_vs_rbox_iou_p50": 0.9997
+  }
+ ],
+ "gt": {
+  "n": 21700,
+  "n_vertices": {
+   "hist": {
+    "5": 7480,
+    "7": 2816,
+    "6": 2510,
+    "9": 1421,
+    "8": 1201,
+    "10": 692,
+    "11": 651,
+    "12": 345
+   },
+   "p50": 7.0,
+   "max": 375
+  },
+  "conversion_iou_stored": {
+   "p1": 0.5,
+   "p50": 0.8296,
+   "mean": 0.8086,
+   "frac_lt_0p9": 0.7571
+  },
+  "conversion_iou_recomputed": {
+   "p1": 0.5,
+   "p50": 0.8296,
+   "mean": 0.8086,
+   "frac_lt_0p9": 0.7574,
+   "frac_lt_0p5": 0.0091
+  },
+  "frac_concave": 0.1267,
+  "area_ratio_p50": 1.0
+ }
+}

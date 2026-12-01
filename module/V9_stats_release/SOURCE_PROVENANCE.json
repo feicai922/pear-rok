@@ -1,0 +1,67 @@
+{
+  "algorithm": "V9 stats, frozen",
+  "algorithm_changed": false,
+  "files": [
+    {
+      "file": "eps_refiner_v9/refiner.py",
+      "source": "outputs/eps_v9_baseline/inference/refiner.py",
+      "source_sha256": "91e0fe47bcac91da3f2159cf562562e55ea9b6a9e0f0b9c1bb3ef9cd3e125c68",
+      "packaged_sha256": "91e0fe47bcac91da3f2159cf562562e55ea9b6a9e0f0b9c1bb3ef9cd3e125c68",
+      "change": "unchanged"
+    },
+    {
+      "file": "eps_refiner_v9/deploy.py",
+      "source": "outputs/eps_v9_baseline/inference/deploy.py",
+      "source_sha256": "8e6512109f4fdb5cfa6408c70a1f07efe53fc24de0070644ec489bc924eea815",
+      "packaged_sha256": "0ea61fee4206696c539661ae78f5f9382cd26ea6b9911f4668a697f6aa4a743b",
+      "change": "package-relative imports only"
+    },
+    {
+      "file": "eps_refiner_v9/evidence8.py",
+      "source": "outputs/eps_v9_baseline/inference/evidence8.py",
+      "source_sha256": "4262c23d7439851b598c6022522d5d86505841b918310374c33fb62abd740cc4",
+      "packaged_sha256": "1dff61f2da0dfef4b44a450892c1eaf709c8afe5661e7d6e42246dadc6846a94",
+      "change": "package-relative imports only"
+    },
+    {
+      "file": "eps_refiner_v9/policy9.py",
+      "source": "outputs/eps_v9_baseline/inference/policy9.py",
+      "source_sha256": "f50e2f2b0138a161baaebcbf6b0a883e8fc9dc58acc342aaa6125dbfbe082ccd",
+      "packaged_sha256": "4dffde9e370c509e1756aa7bf0db2a15c7469a59dd1227d725cd607569147fdb",
+      "change": "package-relative imports only"
+    },
+    {
+      "file": "eps_refiner_v9/fast8.py",
+      "source": "outputs/eps_v9_baseline/inference/fast8.py",
+      "source_sha256": "41c9fea0541911bd2c04ad52483d6140c8cf5c84a56c1cddfddcca3a30a8f744",
+      "packaged_sha256": "41c9fea0541911bd2c04ad52483d6140c8cf5c84a56c1cddfddcca3a30a8f744",
+      "change": "unchanged"
+    },
+    {
+      "file": "eps_refiner_v9/fast9.py",
+      "source": "outputs/eps_v9_baseline/inference/fast9.py",
+      "source_sha256": "0144a578ef15846f7e415d24f46475783ea67fac77a9b1a7e6799b462042250a",
+      "packaged_sha256": "0144a578ef15846f7e415d24f46475783ea67fac77a9b1a7e6799b462042250a",
+      "change": "unchanged"
+    },
+    {
+      "file": "eps_refiner_v9/mmrotate_v4.py",
+      "source": "outputs/eps_v9_baseline/inference/mmrotate_v4.py",
+      "source_sha256": "25c5ee360647f0b21b56d662656ae14e34d931f26a8a3854cb609f9509ef16b0",
+      "packaged_sha256": "25c5ee360647f0b21b56d662656ae14e34d931f26a8a3854cb609f9509ef16b0",
+      "change": "unchanged"
+    },
+    {
+      "file": "eps_refiner_v9/weights/v9_stats_101.pth",
+      "source": "outputs/eps_v9_baseline/inference/v9_stats_101.pth",
+      "sha256": "d6dfa0ab68a95a1e57b5ffa98838414d404309a2b6e862319602b0454fee181d",
+      "change": "unchanged checkpoint"
+    },
+    {
+      "file": "eps_refiner_v9/weights/v9_stats_103.pth",
+      "source": "outputs/eps_v9_baseline/inference/v9_stats_103.pth",
+      "sha256": "49c845994ec610db07994063be4d2d6b2918fb85d028fb816cb0753fbc224008",
+      "change": "unchanged checkpoint"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eps-refiner-v9"
+version = "0.9.0"
+description = "Frozen V9 stats image-space rotated-box refinement adapter"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["eps_refiner_v9*"]
+
+[tool.setuptools.package-data]
+eps_refiner_v9 = ["weights/*.pth"]

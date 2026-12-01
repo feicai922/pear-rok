@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "algorithm_changed": false,
+  "new_AP_experiment": false,
+  "device": "cuda",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "environment": {
+    "torch": "2.1.2+cu118",
+    "mmcv": "2.1.0",
+    "mmengine": "0.10.5",
+    "mmdet": "3.2.0",
+    "mmrotate": "1.0.0rc1",
+    "triton": "2.1.0"
+  },
+  "checkpoints": [
+    {
+      "seed": 101,
+      "parameters": 13148,
+      "controller_parameters": 354,
+      "blend": 0.5,
+      "state_dict_exact": true,
+      "original_reference_max_error": 0.0,
+      "fused_reference_max_error": 0.0,
+      "empty_pass": true,
+      "limits_pass": true,
+      "input_unchanged": true,
+      "tensor_and_rotatedboxes_adapter_pass": true
+    },
+    {
+      "seed": 103,
+      "parameters": 13148,
+      "controller_parameters": 354,
+      "blend": 0.5,
+      "state_dict_exact": true,
+      "original_reference_max_error": 0.0,
+      "fused_reference_max_error": 4.76837158203125e-07,
+      "empty_pass": true,
+      "limits_pass": true,
+      "input_unchanged": true,
+      "tensor_and_rotatedboxes_adapter_pass": true
+    }
+  ],
+  "checkpoint_switch_cache_pass": true
+}
