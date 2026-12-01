@@ -8,3 +8,6 @@ __pycache__/
 *.log
 *.log.json
 /tmp/
+
+# 公开可下载的预训练权重
+*.pt
